@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>서울 탐방 | 통합 앱</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, "Malgun Gothic", sans-serif; background: #f4f7fb; color: #192b40; }
+    main { max-width: 1080px; margin: auto; padding: 64px 24px 40px; }
+    header { margin-bottom: 36px; }
+    .eyebrow { color: #32639a; font-weight: 700; font-size: 13px; letter-spacing: .15em; }
+    h1 { font-size: clamp(32px, 6vw, 52px); margin: 12px 0; letter-spacing: -.06em; }
+    header p { color: #52647a; line-height: 1.7; }
+    .apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .app { display: flex; flex-direction: column; min-height: 280px; padding: 25px; background: #fff; border: 1px solid #dce4ee; border-radius: 20px; text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s; }
+    .app:hover { transform: translateY(-4px); box-shadow: 0 12px 28px #192b4014; }
+    .app:focus-visible { outline: 3px solid #2872d0; outline-offset: 4px; }
+    .icon { display: grid; place-items: center; width: 60px; height: 60px; background: #eaf1fc; border-radius: 16px; font-size: 30px; }
+    .app:nth-child(1) .icon { background: #fcf0e4; }
+    .app:nth-child(3) .icon { background: #e1f4f1; }
+    h2 { font-size: 22px; margin: 22px 0 8px; }
+    .app p { color: #536579; line-height: 1.65; margin: 0 0 24px; font-size: 15px; }
+    .launch { margin-top: auto; padding-top: 14px; border-top: 1px solid #e6ebf1; font-weight: 700; color: #245999; display: flex; justify-content: space-between; }
+    footer { margin-top: 40px; border-top: 1px solid #dce4ee; padding-top: 18px; color: #627389; font-size: 13px; }
+    @media (max-width: 720px) { .apps { grid-template-columns: 1fr; } main { padding: 36px 18px; } .app { min-height: 230px; } }
+    @media (prefers-reduced-motion: reduce) { .app { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">SEOUL · WEB APP HUB</div>
+      <h1>서울 탐방 통합 앱</h1>
+      <p>문화유산, 길찾기, 지역별 날씨를 한 곳에서 확인하세요.<br>이용할 앱을 선택하면 해당 페이지로 이동합니다.</p>
+    </header>
+    <nav class="apps" aria-label="앱 선택">
+      <a class="app" href="./Kyungbok/Gyeongbokgung.html">
+        <span class="icon" aria-hidden="true">🏯</span>
+        <h2>경복궁 탐방</h2>
+        <p>경복궁의 역사와 문화유산, 영상, 음악 및 갤러리를 둘러보세요.</p>
+        <span class="launch">앱 실행 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="app" href="./Map/Seoul_GoogleMaps_GPS_Navigation.html">
+        <span class="icon" aria-hidden="true">🗺️</span>
+        <h2>서울 길찾기</h2>
+        <p>Google Maps와 GPS를 이용해 출발지와 목적지 사이의 경로를 확인하세요.</p>
+        <span class="launch">앱 실행 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="app" href="./Weather/weather-app-integrated.html">
+        <span class="icon" aria-hidden="true">🌤️</span>
+        <h2>지역별 날씨</h2>
+        <p>도시별 기상 정보와 현재 위치의 날씨, 기상 예보를 확인하세요.</p>
+        <span class="launch">앱 실행 <span aria-hidden="true">→</span></span>
+      </a>
+    </nav>
+    <footer>서울 탐방 통합 웹 앱 · HTML / CSS / JavaScript</footer>
+  </main>
+</body>
+</html>
